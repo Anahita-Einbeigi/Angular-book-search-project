@@ -1,0 +1,12 @@
+<div>
+  <h1>Book List</h1>
+  <p>Search for books</p>
+  <!-- <img src='assets/images/hero.png' alt="Logo"> -->
+  <div class="search-bar">
+    <input #searchBox type="text" placeholder="Search books">
+    <button (click)="getBooks(searchBox.value)">Search</button>
+  </div>
+  <div class="books">
+    <app-book-card *ngFor="let b of books" [book]="b"></app-book-card>
+  </div>
+</div>

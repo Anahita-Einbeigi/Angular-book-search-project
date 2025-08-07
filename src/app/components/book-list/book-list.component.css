@@ -1,0 +1,40 @@
+/* Centrera allt innehåll på sidan */
+div {
+  text-align: center;
+  padding: 20px;
+}
+
+/* Hero image (logon) */
+img {
+  max-width: 200px;
+  margin-bottom: 20px;
+}
+
+/* Sökfält och knapp */
+.search-bar {
+  margin: 20px auto;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.search-bar input {
+  padding: 10px;
+  width: 300px;
+  font-size: 16px;
+}
+
+.search-bar button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Böckerna */
+.books {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+  padding: 0 20px;
+}

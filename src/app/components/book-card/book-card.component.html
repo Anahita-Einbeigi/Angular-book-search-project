@@ -1,0 +1,5 @@
+<div class="book-card">
+  <img [src]="book.volumeInfo.imageLinks?.thumbnail || 'assets/images/placeholder.jpg'" alt="Book cover">
+  <h3>{{ book.volumeInfo.title }}</h3>
+  <p *ngIf="book.volumeInfo.authors">By {{ book.volumeInfo.authors.join(', ') }}</p>
+</div>

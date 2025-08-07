@@ -1,4 +1,15 @@
 # BooksFrontend
+skapa en fil: ng new books-frontend
+kör projekt: ng serve
+skapa en service:
+    ng generate service services/books
+skapa olika komponenter:
+    ng generate component components/book-list
+    ng generate component components/book-card
+
+
+
+
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.8.
 
